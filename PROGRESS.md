@@ -61,4 +61,16 @@ Plain HTML pages at the repo root; no build step.
   project's own notes, not here.
 - When page copy changes, update that page's `<lastmod>` in `sitemap.xml`.
 
-HANDOFF-ANCHOR: 6e57c35
+## Homepage design study (2026-12-23)
+
+- Privacy and setup pages describe the sheet check and side panel.
+- The design/homepage-studies branch contains three standalone mockups. Open
+  design-system/previews/directions/index.html locally for the desktop and mobile comparison.
+  Its screenshots are in design-system/previews/screenshots/directions/.
+- Field Guide uses a specimen illustration. The Shortlist lets readers try three example
+  outputs for one listing. Open Air pairs landscape photography with a product walkthrough.
+- Checked widths from 320 to 1440 pixels and the interactive examples in Chromium.
+  No changes to the production homepage. Automatic deployment is off for this design branch.
+- Next step is design feedback. Keep implementation separate.
+
+HANDOFF-ANCHOR: 10b33e0ab8cacb48d82d7291d5f8827d80ca0a6e
