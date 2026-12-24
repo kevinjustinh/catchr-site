@@ -176,7 +176,7 @@
       <div class="inner">
         <p class="eyebrow">Catchr Chrome Extension</p>
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated: November 1, 2026</p>
+        <p class="meta">Last updated: December 23, 2026</p>
 
         <p>Catchr is a Chrome extension helping job seekers track applications and refine resumes with AI. This page outlines what data Catchr accesses, how it's used, and what is never collected.</p>
 
@@ -205,7 +205,7 @@
         <p>This policy covers every current version of Catchr. Versions before 2.0 use Gemini only. Version 2.0 adds Claude and ChatGPT as optional choices. Until your extension updates to 2.0, those choices aren't available and Catchr sends nothing to Anthropic or OpenAI.</p>
         <p>Catchr connects to these services using your own Google account and your own AI key:</p>
         <ul>
-          <li><strong>Google Sheets API:</strong> logs applications to your own Sheet.</li>
+          <li><strong>Google Sheets API:</strong> saves jobs to your own sheet. If you agree, Catchr also reads that sheet in your browser when you open a job, to show whether you've already saved it and which other roles you saved at that company. You can turn this off in Catchr's Settings. Your sheet's contents aren't sent to us or to an AI.</li>
           <li><strong>Google Docs API:</strong> reads your resume and creates tailored copies and interview prep documents. Catchr may also read connected resumes in your browser to suggest your name for you to confirm. That step doesn't send your resume to an AI.</li>
           <li><strong>Google Drive API:</strong> organizes those copies, using the <code>drive.file</code> scope, so Catchr can only see files it created or that you picked.</li>
           <li><strong>The AI you choose:</strong> Google's Gemini API, Anthropic's Claude API, or OpenAI's API processes your resume (with the name and contact details Catchr detects removed) and job descriptions using your key. Catchr sends each request only to the one you picked. Before Catchr sends anything to Anthropic or OpenAI for the first time, it shows you what it will send and asks you to agree. If what it sends to them changes, it asks again.</li>
@@ -227,7 +227,7 @@
         <p>Your job data, your resume contents, and your API key are never sent to this page.</p>
 
         <h2>Job page data</h2>
-        <p>Catchr reads the job listing you are viewing (title, company, location, and description) in your browser, and sends it directly to the AI you chose, using your key, when you use an AI feature. Catching a job can also run a fit check automatically, if you have one resume connected and your tracker sheet has a Fit Score column. That automatic check uses the same resume filtering described above. Job descriptions are sent without that filtering.</p>
+        <p>Catchr reads the job listing you are viewing (title, company, location, and description) in your browser, and sends it directly to the AI you chose, using your key, when you use an AI feature. Catching a job can also run a fit check automatically, if you have one resume connected and your tracker sheet has a Fit Score column. That automatic check uses the same resume filtering described above. Job descriptions are sent without that filtering. When you open a job, Catchr also checks the description in your browser for things like visa sponsorship or office days. That check doesn't use AI and sends nothing.</p>
         <p>When you create Interview Prep, Catchr may also ask the AI to look up public information about the company, using only the company name and job title. Claude and ChatGPT use their own web search. In version 2.0 and later, Gemini tries to read the company's own website instead. When the research finds sources, the prep document lists them. If it finds none, the prep document is written from your resume and the job description alone. Earlier versions use Google Search for Gemini. Catchr doesn't save any of it outside your browser and your Google account, though the AI you chose may keep it for a time under its own terms.</p>
 
         <h2>Permissions</h2>
@@ -238,6 +238,7 @@
           <li><strong>notifications:</strong> tell you when a tailored resume is ready.</li>
           <li><strong>alarms:</strong> keep longer tasks running in the background.</li>
           <li><strong>webNavigation:</strong> notice when you open a job page, so the Catch It button can appear.</li>
+          <li><strong>sidePanel:</strong> shows Catchr in Chrome's side panel, next to the page you're on.</li>
           <li><strong>Anthropic and OpenAI</strong> (optional): Chrome asks for these only if you choose Claude or ChatGPT. They let Catchr send your AI requests to that company, and no other site.</li>
           <li><strong>Job sites</strong> (LinkedIn, Indeed, Greenhouse, Lever, Wellfound, and Ashby): show the Catch It button on job listings and read the listing you are viewing.</li>
         </ul>
