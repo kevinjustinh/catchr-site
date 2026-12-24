@@ -131,7 +131,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Catchr" />
 <meta property="og:title" content="Catchr privacy policy" />
-<meta property="og:description" content="How Catchr handles your data: everything it creates lives in your own Google account." />
+<meta property="og:description" content="How Catchr handles your data: your jobs and documents live in your own Google account." />
 <meta property="og:url" content="https://www.jobcatchr.app/privacy" />
 <meta property="og:image" content="https://www.jobcatchr.app/assets/og-image.jpg" />
 <meta property="og:image:width" content="2400" />
@@ -139,7 +139,7 @@
 <meta property="og:image:alt" content="Catchr: the free job tracker with AI built in. Check your fit, tailor your resume, prep the interview." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Catchr privacy policy" />
-<meta name="twitter:description" content="How Catchr handles your data: everything it creates lives in your own Google account." />
+<meta name="twitter:description" content="How Catchr handles your data: your jobs and documents live in your own Google account." />
 <meta name="twitter:image" content="https://www.jobcatchr.app/assets/og-image.jpg" />
 </head>
 <body>
@@ -185,29 +185,29 @@
         </div>
 
         <h2>Data we never collect</h2>
-        <p>The extension includes no analytics, tracking pixels, or account requirements. Nothing you do in Catchr is reported back to us.</p>
+        <p>The extension includes no analytics or tracking pixels, and there's no Catchr account to create. Nothing you do in Catchr is reported back to us.</p>
 
         <h2>Data stored on your device</h2>
         <p>Catchr keeps the following in your browser's storage. None of it is ever sent to us:</p>
         <ul>
           <li>Your AI key or keys (Gemini, Claude, or ChatGPT, whichever you add). Each key is sent only to the company that issued it, when you use an AI feature or when Catchr checks that the key works.</li>
-          <li>Connected resume files: the name and ID only, chosen with the Google file picker.</li>
-          <li>Your name, if you confirm it, so Catchr can remove it from your resume before the AI sees it.</li>
-          <li>Your connected job tracking sheet: the name and ID only, chosen with the Google file picker.</li>
-          <li>Your settings, such as the color theme and whether the Catch It button shows on job sites.</li>
+          <li>Connected resume files: the name and ID, chosen with the Google file picker, and any label you give them.</li>
+          <li>Your name, if you confirm it, so Catchr can remove it from your resume before the AI sees it. Catchr may also keep the name it suggested from your resume until you close your browser.</li>
+          <li>Your connected job tracking sheet: the name and ID, and setup details such as which tab and row your jobs start on.</li>
+          <li>Your settings and choices, such as the color theme, whether the Catch It button shows on job sites, whether Catchr checks your sheet for saved jobs, and which setup steps you've finished.</li>
           <li>In version 2.0 and later, your chosen AI and a record of any agreement to use Claude or ChatGPT, including the agreement version and when you accepted it. The record is kept even if you then decline Chrome's access prompt.</li>
-          <li>Recent results, such as your last fit score and the link to your last tailored resume. These are cleared when you close your browser.</li>
-          <li>Job details you're editing in the popup, including any job description you paste. These are cleared when you close your browser.</li>
-          <li>A troubleshooting log of recent AI requests. It records only timings and status codes, never your resume, job details, documents, or keys. It is cleared when you close your browser and leaves your device only if you copy it yourself.</li>
+          <li>Recent results, such as fit scores and the reasons behind them (which can quote your resume), your latest interview prep, links to your documents, and the job details that go with them. These are cleared when you close your browser.</li>
+          <li>Job details you're editing in Catchr, including any job description you paste and the address of the page. These are cleared when you close your browser.</li>
+          <li>A troubleshooting log of recent AI requests, with details such as the tool, the AI model, timings, and error types. It never records your resume, job details, documents, or keys. A separate note about your last saved job can include its row number, the length of the description, or an error message. Both are cleared when you close your browser and leave your device only if you copy them yourself.</li>
         </ul>
 
         <h2>Data sent to third-party services</h2>
         <p>This policy covers every current version of Catchr. Versions before 2.0 use Gemini only. Version 2.0 adds Claude and ChatGPT as optional choices. Until your extension updates to 2.0, those choices aren't available and Catchr sends nothing to Anthropic or OpenAI.</p>
         <p>Catchr connects to these services using your own Google account and your own AI key:</p>
         <ul>
-          <li><strong>Google Sheets API:</strong> saves jobs to your own sheet. If you agree, Catchr also reads that sheet in your browser when you open a job, to show whether you've already saved it and which other roles you saved at that company. You can turn this off in Catchr's Settings. Your sheet's contents aren't sent to us or to an AI.</li>
-          <li><strong>Google Docs API:</strong> reads your resume and creates tailored copies and interview prep documents. Catchr may also read connected resumes in your browser to suggest your name for you to confirm. That step doesn't send your resume to an AI.</li>
-          <li><strong>Google Drive API:</strong> organizes those copies, using the <code>drive.file</code> scope, so Catchr can only see files it created or that you picked.</li>
+          <li><strong>Google Sheets API:</strong> creates a job tracker for you or uses a sheet you pick. Catchr reads and updates it to save jobs, add fit scores, and update the Dashboard tab. If it doesn't know which tab holds your jobs, it reads the top rows of each tab to find out. If you agree, Catchr also reads the whole tracker tab, including any columns you added, when you open a job. It does that in your browser, to show whether you've already saved the job and which other roles you saved at that company. You can turn this off in Catchr's Settings. Your sheet's contents aren't sent to us or to an AI.</li>
+          <li><strong>Google Docs API:</strong> reads your resume, and edits the tailored copies and interview prep documents Catchr makes. Catchr may also read connected resumes in your browser to suggest your name for you to confirm. That step doesn't send your resume to an AI.</li>
+          <li><strong>Google Drive API:</strong> creates folders for those files, copies your resume, creates prep documents, and adds review comments to tailored copies. If you cancel or something goes wrong partway, Catchr may permanently delete the unfinished file it just made. It doesn't delete your original resume or your tracker. Catchr uses the <code>drive.file</code> scope, so it can only see files it created or that you picked.</li>
           <li><strong>The AI you choose:</strong> Google's Gemini API, Anthropic's Claude API, or OpenAI's API processes your resume (with the name and contact details Catchr detects removed) and job descriptions using your key. Catchr sends each request only to the one you picked. Before Catchr sends anything to Anthropic or OpenAI for the first time, it shows you what it will send and asks you to agree. If what it sends to them changes, it asks again.</li>
         </ul>
         <p>Your key goes directly from your browser to that company. It is never transmitted to any Catchr server.</p>
@@ -222,20 +222,20 @@
         <ul>
           <li>It has no server-side code and no database, and it stores nothing.</li>
           <li>The Google access token it needs is passed in the fragment of the web address, the portion that browsers never transmit to a server.</li>
-          <li>After a successful selection, it returns only the name and ID of the file you selected to the extension; cancel and error states return only their status.</li>
+          <li>After a successful selection, it returns only the name and ID of the file you selected to the extension; canceling returns only its status, and an error can include a short explanation.</li>
         </ul>
         <p>Your job data, your resume contents, and your API key are never sent to this page.</p>
 
         <h2>Job page data</h2>
-        <p>Catchr reads the job listing you are viewing (title, company, location, and description) in your browser, and sends it directly to the AI you chose, using your key, when you use an AI feature. Catching a job can also run a fit check automatically, if you have one resume connected and your tracker sheet has a Fit Score column. That automatic check uses the same resume filtering described above. Job descriptions are sent without that filtering. When you open a job, Catchr also checks the description in your browser for things like visa sponsorship or office days. That check doesn't use AI and sends nothing.</p>
-        <p>When you create Interview Prep, Catchr may also ask the AI to look up public information about the company, using only the company name and job title. Claude and ChatGPT use their own web search. In version 2.0 and later, Gemini tries to read the company's own website instead. When the research finds sources, the prep document lists them. If it finds none, the prep document is written from your resume and the job description alone. Earlier versions use Google Search for Gemini. Catchr doesn't save any of it outside your browser and your Google account, though the AI you chose may keep it for a time under its own terms.</p>
+        <p>Catchr reads the job listing you are viewing (title, company, location, description, link, and pay if it's shown) in your browser. While the side panel is open, it follows the tab you're on and looks for job details on any page Chrome lets Catchr read, even if the Catch It button is turned off. When you use an AI feature, Catchr sends the job description directly to the AI you chose, using your key. Interview Prep and Tailor Resume can also send the company and job title. The link and pay go in your interview prep document. Catching a job can also run a fit check automatically, if you have one resume connected and your tracker sheet has a Fit Score column. That automatic check uses the same resume filtering described above. Job descriptions are sent without that filtering. When you open a job, Catchr also checks the description in your browser for things like visa sponsorship or office days. That check doesn't use AI and sends nothing.</p>
+        <p>When you create Interview Prep, Catchr may also ask the AI to look up public information about the company, using only the company name and job title. Claude and ChatGPT use their own web search. In version 2.0 and later, Gemini tries to read the company's own website instead. When the research comes with sources, the prep document lists them. If the research finds nothing useful, the prep document is written from your resume and the job description alone. Earlier versions use Google Search for Gemini. Catchr doesn't save any of it outside your browser and your Google account, though the AI you chose may keep it for a time under its own terms.</p>
 
         <h2>Permissions</h2>
         <ul>
           <li><strong>identity:</strong> signs you in with Google.</li>
           <li><strong>storage:</strong> keeps the settings and items listed above in your browser.</li>
           <li><strong>activeTab and scripting:</strong> read the job listing you are viewing.</li>
-          <li><strong>notifications:</strong> tell you when a tailored resume is ready.</li>
+          <li><strong>notifications:</strong> tell you when a resume or interview prep is ready or has failed, or when a file is connected. They can show a file name or job title.</li>
           <li><strong>alarms:</strong> keep longer tasks running in the background.</li>
           <li><strong>webNavigation:</strong> notice when you open a job page, so the Catch It button can appear.</li>
           <li><strong>sidePanel:</strong> shows Catchr in Chrome's side panel, next to the page you're on.</li>
@@ -247,7 +247,7 @@
         <ul>
           <li>Uninstalling Catchr removes everything it stored in your browser, including your API key.</li>
           <li>To remove Catchr's access to your Google account, open <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">your Google account's third-party connections</a> and remove Catchr.</li>
-          <li>Sheets and documents Catchr created are yours and stay in your Google Drive until you delete them.</li>
+          <li>Sheets and finished documents Catchr created are yours and stay in your Google Drive until you delete them.</li>
           <li>To retire your AI key, delete it where you made it: <a href="https://aistudio.google.com/app/apikey" target="_blank" rel="noopener">Google AI Studio</a>, the <a href="https://console.anthropic.com/settings/keys" target="_blank" rel="noopener">Anthropic Console</a>, or the <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAI Platform</a>.</li>
           <li>Uninstalling Catchr or deleting your key doesn't delete requests or responses an AI company has already kept. Use that company's API data controls or support to ask for deletion; its retention rules and legal exceptions still apply.</li>
         </ul>
