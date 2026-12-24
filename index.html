@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Catchr: Free AI Job Tracker &amp; Resume Tailor for Chrome</title>
-<meta name="description" content="Free Chrome extension that saves jobs to your Google Sheet in one click, then uses AI to score your fit, tailor your resume, and prep your interview." />
+<meta name="description" content="Free Chrome extension that saves jobs to your Google Sheet, spots deal-breakers, and uses AI to score your fit, tailor your resume, and prep your interview." />
 <link rel="canonical" href="https://www.jobcatchr.app/" />
 <link rel="icon" type="image/webp" href="assets/net-forest.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -411,7 +411,7 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Catchr" />
 <meta property="og:title" content="Catchr: the free job tracker with AI built in" />
-<meta property="og:description" content="Free Chrome extension that saves jobs to your Google Sheet in one click, then uses AI to score your fit, tailor your resume, and prep your interview." />
+<meta property="og:description" content="Free Chrome extension that saves jobs to your Google Sheet, spots deal-breakers, and uses AI to score your fit, tailor your resume, and prep your interview." />
 <meta property="og:url" content="https://www.jobcatchr.app/" />
 <meta property="og:image" content="https://www.jobcatchr.app/assets/og-image.jpg" />
 <meta property="og:image:width" content="2400" />
@@ -419,7 +419,7 @@
 <meta property="og:image:alt" content="Catchr: the free job tracker with AI built in. Check your fit, tailor your resume, prep the interview." />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Catchr: the free job tracker with AI built in" />
-<meta name="twitter:description" content="Free Chrome extension that saves jobs to your Google Sheet in one click, then uses AI to score your fit, tailor your resume, and prep your interview." />
+<meta name="twitter:description" content="Free Chrome extension that saves jobs to your Google Sheet, spots deal-breakers, and uses AI to score your fit, tailor your resume, and prep your interview." />
 <meta name="twitter:image" content="https://www.jobcatchr.app/assets/og-image.jpg" />
 <script type="application/ld+json">
 {
@@ -448,7 +448,7 @@
       "@type": "SoftwareApplication",
       "@id": "https://www.jobcatchr.app/#app",
       "name": "Catchr",
-      "description": "A free Chrome extension that logs job listings to your own Google Sheet in one click, then uses AI to score your fit, tailor your resume, and build an interview prep doc.",
+      "description": "A free Chrome extension that logs job listings to your own Google Sheet in one click, points out common deal-breakers in the post, and uses AI to score your fit, tailor your resume, and build an interview prep doc. It opens in Chrome's side panel, next to the job post.",
       "applicationCategory": "BusinessApplication",
       "applicationSubCategory": "Job search",
       "operatingSystem": "Chrome",
@@ -463,7 +463,10 @@
       },
       "featureList": [
         "One-click job capture to your own Google Sheet",
-        "AI fit score against your resume",
+        "Points out common deal-breakers in a job post, such as no visa sponsorship or office days, without AI",
+        "Shows if you already saved a job, and other roles you saved at the same company (optional)",
+        "Opens in Chrome's side panel, next to the job post",
+        "AI fit score against your resume, with the reasons behind it",
         "AI resume tailoring in Google Docs",
         "AI interview prep document",
         "Works on LinkedIn, Indeed, Greenhouse, Lever, Wellfound and Ashby"
@@ -510,7 +513,7 @@
       <div class="hero-copy">
         <p class="eyebrow">Catchr for Chrome</p>
         <h1>The free job tracker with AI built in.</h1>
-        <p class="sub">Catchr tracks every job you're watching, then puts AI to work on each one: scoring your fit, tailoring your resume to the role, and getting your interview answers ready, all from your browser. Catchr itself is free.</p>
+        <p class="sub">Catchr tracks every job you're watching, points out common deal-breakers, then puts AI to work on each one: scoring your fit, tailoring your resume to the role, and getting your interview answers ready, all in a side panel next to the job post. Catchr itself is free.</p>
         <div class="hero-actions">
           <a class="btn btn-chrome btn-lg" href="https://chromewebstore.google.com/detail/kleffbpannecinoopgebbdhkfpkjhbia?utm_source=jobcatchr.app&amp;utm_medium=website&amp;utm_campaign=home-hero" target="_blank" rel="noopener">
             <img class="net" src="assets/net-cream.webp" alt="" />
@@ -523,7 +526,7 @@
         </div>
       </div>
       <div class="hero-shot">
-        <img src="assets/card-catch.webp" alt="The Catchr browser popup showing the job it found (Senior Community Manager at Catchr, San Francisco, CA) with an Edit button, a Catch It button, and the three AI tools below: Check Fit, Tailor Resume and Interview Prep." />
+        <img src="assets/card-catch.webp" alt="Catchr showing the job it found (Senior Community Manager at Catchr, San Francisco, CA) with an Edit button, a Catch It button, and the three AI tools below: Check Fit, Tailor Resume and Interview Prep." />
       </div>
     </div>
   </header>
@@ -543,11 +546,11 @@
           <div class="copy">
             <span class="ftag"><span class="swatch" style="background:var(--sage);"></span><span class="label">Check Fit</span></span>
             <h3>Know where you stand before you apply.</h3>
-            <p class="desc">Every application goes better when you know where you stand. Catchr scores your background against the job description across skills, experience, and soft skills, so you can apply with clarity instead of hope.</p>
+            <p class="desc">Every application goes better when you know where you stand. Catchr scores your background against the job description across skills, experience, and soft skills, so you can apply with clarity instead of hope. Open “Show me why” to see what was found, partly found, or not found in your resume.</p>
             <ul class="blist">
               <li><span class="tick" style="background:var(--sage);"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.2 4.6 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Skills, experience &amp; soft skills scored</li>
               <li><span class="tick" style="background:var(--sage);"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.2 4.6 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Pinpoints your gaps clearly</li>
-              <li><span class="tick" style="background:var(--sage);"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.2 4.6 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Realistic scores you can act on</li>
+              <li><span class="tick" style="background:var(--sage);"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.2 4.6 9 10 3" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Shows you why, with no extra AI request</li>
             </ul>
           </div>
           <div class="plate">
@@ -605,7 +608,7 @@
         <div class="copy">
           <p class="eyebrow">On the page, not in the way</p>
           <h2 style="font-size:clamp(2rem,3.8vw,3rem);color:var(--ink);margin-top:14px;">Your AI tools, right on the job posting.</h2>
-          <p class="desc">Catchr also puts Check Fit, Tailor Resume, and Interview Prep directly on the listing you're reading, so you can run any tool without opening the popup or leaving the page.</p>
+          <p class="desc">Catchr also puts Check Fit, Tailor Resume, and Interview Prep directly on the listing you're reading, and you can keep it open in Chrome's side panel while you read. It points out common deal-breakers too, like no visa sponsorship, required US citizenship or security clearance, office days, or travel of 25% or more, each with the sentence from the post. That check doesn't use AI or need a key. It only catches common wording in English, so still read the full post.</p>
           <div class="chips" style="margin-top:28px;" aria-label="Works on these job boards">
             <span class="chip-light">LinkedIn</span>
             <span class="chip-light">Greenhouse</span>
@@ -628,7 +631,7 @@
       <div>
         <p class="eyebrow">Track every application</p>
         <h2>One sheet, built and run by Catchr.</h2>
-        <p class="desc">Catchr creates a single Google Sheet for your search and fills it in every time you hit Catch It, tracking each role you apply to, with space to update the status as you move through the process. Flip to the Dashboard tab and Catchr has already done the math: total applications, response and interview rates, weekly momentum, and insights like your best day to apply, all kept up to date automatically.</p>
+        <p class="desc">Catchr creates a single Google Sheet for your search and fills it in every time you hit Catch It, tracking each role you apply to, with space to update the status as you move through the process. If you agree, Catchr also checks the sheet when you open a job, so you can see if you already saved it and up to three other roles you saved at the same company. Flip to the Dashboard tab and Catchr has already done the math: total applications, response and interview rates, weekly momentum, and insights like your best day to apply, all kept up to date automatically.</p>
       </div>
       <div class="sheet" role="img" aria-label="The Jobs tab of a Google Sheet titled Job Hunt, listing tracked applications with company, role, location, and status: interviewing, offer, applied, and rejected.">
         <div class="sheet-bar">
@@ -695,7 +698,7 @@
         <div class="step">
           <div class="num"><b>02</b></div>
           <h3>Catch the listing</h3>
-          <p>See a role on LinkedIn, Greenhouse, Lever, or anywhere else. Click Catchr and the job lands in your tracker instantly, without leaving the page.</p>
+          <p>See a role on LinkedIn, Greenhouse, Lever, or anywhere else. Click Catch It, and the job lands in your tracker while the post stays open.</p>
           <div class="rule"></div>
         </div>
         <div class="step">
@@ -719,7 +722,7 @@
       <div class="pgrid">
         <div class="pitem">
           <div class="h"><span class="mk"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.2 4.6 9 10 3" stroke="#1f5a3f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Stored in your Drive</div>
-          <p>Caught jobs, tailored resumes and prep docs are written straight to your own Google account.</p>
+          <p>Caught jobs, tailored resumes and prep docs are written straight to your own Google account. If you let Catchr check your sheet for saved jobs, that happens in your browser. Its contents aren't sent to us or to an AI, and you can turn it off in Settings.</p>
         </div>
         <div class="pitem">
           <div class="h"><span class="mk"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.2 4.6 9 10 3" stroke="#1f5a3f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Nothing hoarded</div>
