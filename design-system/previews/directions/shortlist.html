@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Catchr · 02 · The Shortlist</title><link rel="icon" href="../../../assets/net-forest.webp"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="shortlist.css"><body><main><section class="cover"><header><a class="brand" href="#"><img alt="" src="../../../assets/net-cream.webp">Catchr</a><nav><a href="#tools">Explore tools</a><a href="../../../guides.html">Guides</a><a href="../../../faq.html">FAQ</a></nav><a class="mini" href="../../../setup.html">Setup guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></header>
+<div class="hero">
+  <div class="intro">
+    <h1>Should I<br>apply<span>?</span></h1>
+    <p class="lead">Compare your resume with the job post. See what fits, spot gaps, and save promising roles to Google Sheets.</p>
+    <a class="action" href="https://chromewebstore.google.com/detail/kleffbpannecinoopgebbdhkfpkjhbia" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M22.5 12a10.5 10.5 0 1 1-21 0 10.5 10.5 0 1 1 21 0M16.3 12a4.3 4.3 0 1 1-8.6 0 4.3 4.3 0 1 1 8.6 0M12 7.7h9.2M8.3 14.2 3.7 5.6M15.7 14.2l-4.6 8.2"/></svg><span class="desktop">Add to Chrome</span><span class="phone">View in Chrome Web Store</span></a><p class="fine"><span class="desktop">Free for Chrome.</span><span class="phone">Install on desktop.</span> AI tools use your own key.</p>
+  </div>
+  <div class="stack">
+    <div class="folder"><div class="tab"></div></div>
+    <div class="sheet">
+      <div class="meta"><span>Sample application</span><span>№ 024</span></div>
+      <h2>Senior Community Manager</h2>
+      <p class="where">Catchr &nbsp; / &nbsp; San Francisco, CA</p>
+      <div aria-live="polite" class="report">
+        <div id="fit">
+          <div class="score"><strong>82<span>%</span></strong><b>Good fit</b></div>
+          <div class="track"></div>
+          <p>Your experience running community events fits. Your resume doesn’t mention developer communities.</p>
+        </div>
+        <div id="resume" hidden>
+          <div class="eyeline">Suggested resume edit</div>
+          <p><s>Handled scheduling and outreach for monthly member meetups.</s></p>
+          <p><mark>Coordinated monthly community meetups, from scheduling to member outreach.</mark></p>
+        </div>
+        <div id="prep" hidden>
+          <div class="eyeline">Practice question</div>
+          <p>“How would you know if a meetup brought developers back to the community?”</p>
+          <p>Think about repeat attendance and what changed after the event.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+<section id="tools" aria-label="Explore a sample application">
+  <button aria-controls="fit" aria-pressed="true"><small>01</small><span>Check Fit</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+<button aria-controls="resume" aria-pressed="false"><small>02</small><span>Tailor Resume</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+<button aria-controls="prep" aria-pressed="false"><small>03</small><span>Interview Prep</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+</section>
+<section class="how">
+  <h2>From job post<br>to <span>shortlist.</span></h2>
+  <div><h3>Save the listing</h3><p>Click “Catch It” in Chrome to add the role to your Google Sheet. You can track every application there for free.</p>
+  <h3>Decide where to spend your time</h3><p>Connect your resume and an AI key to compare your experience with the job. If you like the match, tailor a copy of your resume or get interview questions for that role.</p>
+  <a href="../../../setup.html" class="jump">See setup instructions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+</section>
+<script>
+const switches=document.querySelectorAll('#tools button');
+switches.forEach(button=>button.addEventListener('click',()=>{
+  switches.forEach(choice=>{
+    const active=choice===button;
+    choice.setAttribute('aria-pressed',String(active));
+    document.getElementById(choice.getAttribute('aria-controls')).hidden=!active;
+  });
+  const stack=document.querySelector('.stack');
+  if(stack.getBoundingClientRect().top<0)stack.scrollIntoView({block:'center'});
+}));
+</script></main><footer><a class="brand" href="#"><img alt="" src="../../../assets/net-forest.webp">Catchr</a><a href="../../../guides.html">Guides</a><a href="../../../faq.html">FAQ</a><a href="../../../privacy.html">Privacy</a><a href="../../../setup.html">Setup guide</a></footer></body></html>

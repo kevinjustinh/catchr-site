@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Catchr • Homepage studies</title>
+<link rel="icon" href="../../../assets/net-forest.webp">
+<link rel="stylesheet" href="base.css">
+<style>
+body{background:#eeeae4;color:#243b33;padding:clamp(24px,3.2vw,80px);max-width:2300px;margin:auto}
+.top,.switch,.label,.caption{display:flex;align-items:center;justify-content:space-between}
+.top{padding-bottom:28px;gap:24px;flex-wrap:wrap}
+h1{font-size:clamp(28px,2.3vw,48px);letter-spacing:-.04em}
+.switch{border:1px solid #a3afa7;padding:3px;border-radius:40px}
+button{font-size:15px;padding:11px 22px;border-radius:30px;font-weight:500}
+button[aria-pressed=true]{background:var(--deep);color:var(--paper)}
+.grid{display:grid;gap:36px 2vw;border-top:1px solid #a3afa7;padding-top:28px}
+.label{gap:10px;font:600 clamp(23px,1.8vw,44px) var(--display);letter-spacing:-.035em;margin-bottom:18px}
+.label small{font:500 14px 'Work Sans',sans-serif;color:var(--stone);letter-spacing:.03em}
+.label svg{width:24px;margin-left:auto}
+a:hover{text-decoration:none}
+a:hover .label span{text-decoration:underline;text-underline-offset:4px}
+a img{width:100%;box-shadow:0 10px 26px #112a2014,0 1px 2px #112a2020;border-radius:5px}
+p{font-size:16px;margin-top:18px;max-width:42ch;letter-spacing:-.02em}
+.caption{margin:36px 0 0;border-top:1px solid #a3afa7;padding-top:20px;color:var(--stone);font-size:14px}
+.grid.mobile{max-width:1240px;margin:auto}
+.mobile img{max-width:340px;margin:auto}
+.mobile a{max-width:340px;margin:0 auto}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:899px){.caption{display:block}.caption div{margin-bottom:8px}}
+</style>
+<main>
+<div class="top">
+<h1>Catchr homepages</h1>
+<div class="switch"><button aria-pressed="true">Desktop</button><button aria-pressed="false">Mobile</button></div>
+</div>
+<div class="grid">
+<a href="field.html">
+<div class="label"><small>01</small><span>Field Guide</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<img src="../screenshots/directions/field-1280.png" data-file="field" alt="Field Guide homepage">
+<p>An illustrated field guide for deciding which jobs to pursue.</p></a>
+<a href="shortlist.html">
+<div class="label"><small>02</small><span>The Shortlist</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<img src="../screenshots/directions/shortlist-1280.png" data-file="shortlist" alt="The Shortlist homepage">
+<p>Try three Catchr tools on the same sample job.</p></a>
+<a href="air.html">
+<div class="label"><small>03</small><span>Open Air</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
+<img src="../screenshots/directions/air-1280.png" data-file="air" alt="Open Air homepage">
+<p>A quiet moment before the next application.</p></a>
+</div>
+<div class="caption"><div>Choose any preview to open the interactive mockup.</div><div>Design study &nbsp; / &nbsp; Catchr for Chrome</div></div>
+</main>
+<script>
+const buttons=document.querySelectorAll('button');
+buttons.forEach((button,index)=>button.onclick=()=>{
+  buttons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+  document.querySelector('.grid').classList.toggle('mobile',index===1);
+  document.querySelectorAll('img').forEach(img=>img.src='../screenshots/directions/'+img.dataset.file+'-'+(index?390:1280)+'.png');
+});
+</script>
+</html>

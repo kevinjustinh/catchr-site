@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Catchr · 03 · Open Air</title><link rel="icon" href="../../../assets/net-forest.webp"><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="air.css"><body><main><section class="cover"><header><a class="brand" href="#"><img alt="" src="../../../assets/net-cream.webp">Catchr</a><nav><a href="#tools">How it works</a><a href="../../../guides.html">Guides</a><a href="../../../faq.html">FAQ</a></nav><a class="mini" href="../../../setup.html">Setup guide <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></header>
+<div class="intro">
+  <h1>A calmer job search.</h1>
+  <p class="lead">Catchr saves jobs to your Google Sheet and helps you decide which ones are worth your time.</p>
+  <a class="action" href="https://chromewebstore.google.com/detail/kleffbpannecinoopgebbdhkfpkjhbia" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M22.5 12a10.5 10.5 0 1 1-21 0 10.5 10.5 0 1 1 21 0M16.3 12a4.3 4.3 0 1 1-8.6 0 4.3 4.3 0 1 1 8.6 0M12 7.7h9.2M8.3 14.2 3.7 5.6M15.7 14.2l-4.6 8.2"/></svg><span class="desktop">Add to Chrome</span><span class="phone">View in Chrome Web Store</span></a><p class="fine"><span class="desktop">Free for Chrome.</span><span class="phone">Install on desktop.</span> AI tools use your own key.</p>
+</div>
+<a class="jump" href="#tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.65" aria-hidden="true"><path d="M12 3v18m-8-8 8 8 8-8"/></svg> How it works</a>
+</section>
+<section id="tools">
+  <div>
+    <p class="kicker">Catchr for Chrome</p>
+    <h2>One less tab <em>to keep open.</em></h2>
+    <p class="lead">Found a role you like? Click “Catch It” and close the tab. The listing is in your Google Sheet when you’re ready to come back.</p>
+    <details open><summary>Save a job</summary><p>Catchr records the title, company, location, and link. Update the status in your sheet as you hear back.</p></details>
+    <details><summary>Check your fit</summary><p>Connect your resume and your own AI key to see where your experience lines up with the job description.</p></details>
+    <details><summary>Get ready to apply</summary><p>Review suggested changes in a copy of your resume, or get practice questions for your interview.</p></details>
+  </div>
+  <figure><img src="../../../assets/card-catch.webp" alt="Catchr showing the Catch It button for a Senior Community Manager job"></figure>
+</section>
+<script>
+const previews=['catch','checkfit','tailor'];
+const panels=document.querySelectorAll('details');
+panels.forEach((panel,index)=>panel.addEventListener('toggle',()=>{
+  if(!panel.open)return;
+  panels.forEach(other=>{if(other!==panel)other.open=false});
+  const example=document.querySelector('figure img');
+  example.src='../../../assets/card-'+previews[index]+'.webp';
+  example.alt='Catchr example for '+panel.querySelector('summary').textContent;
+}));
+</script></main><footer><a class="brand" href="#"><img alt="" src="../../../assets/net-forest.webp">Catchr</a><a href="../../../guides.html">Guides</a><a href="../../../faq.html">FAQ</a><a href="../../../privacy.html">Privacy</a><a href="../../../setup.html">Setup guide</a></footer></body></html>

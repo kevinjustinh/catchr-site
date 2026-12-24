@@ -1,0 +1,11 @@
+# Artwork for the homepage studies
+
+Generated with the built-in image generation tool. Both PNG files sit beside this note.
+
+## swallowtail.png
+
+Use case: stylized-concept. Asset: square isolated artwork for a high-end natural history journal website. An extraordinarily detailed, arresting, hand-coloured 19th century engraved plate of ONE gorgeous emerald green swallowtail butterfly, dorsal view, wings fully spread, both hindwings with long tapering tails. Perfectly centered, head up. Rich velvety almost-black forest green forewings traversed by broad iridescent malachite and seafoam bands, exquisitely fine engraved venation, small pale ivory marginal dots and little burnished orange red eyespots at the bottom edge. Intricate stippling, real ink, subtle pigment variation. Naturalistic and scientific. Very graphic silhouette. On pure seamless flat bright white (#ffffff) background, no texture on background, no shadow, no margin elements, no pin, no other specimens, no text, NO typography or labels. Fill 92% width, preserve entire butterfly with all antennae and tails visible inside frame.
+
+## lake.png
+
+Use case: photorealistic-natural. Full bleed ultra wide 16:9 analog editorial photograph for a luxury outdoors campaign. A vast, dark and tranquil mountain lake in the Pacific Northwest just before dawn. A single tiny solitary adult in a vivid burnt orange jacket and dark pants standing still looking away from camera on the very end of a narrow weathered wooden pier. Symmetrical central composition. The person's head is centered horizontally and located at 72 percent down the photograph, their entire height just 9% of frame height. Pier starts at bottom center. Expansive layers of fading forested evergreen mountain silhouettes, smoky sage fog, almost black pine trees on the edges, distant muted peach horizon glow, painterly mirror reflections in deep dark viridian water. Top 58 percent of frame is quiet, low contrast moody charcoal teal overcast sky and mist, empty negative space where white type will later go. Shot from slightly elevated viewpoint. Premium fine-grain 35mm film stock, quiet cinematic, immersive, hope and clarity. Deep shadows, muted colors, understated fine art travel photography. No other people, no boats or buildings, no lights, no lettering or graphics.

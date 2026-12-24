@@ -1,4 +1,5 @@
 {
+  "git": { "deploymentEnabled": { "design/homepage-studies": false } },
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
